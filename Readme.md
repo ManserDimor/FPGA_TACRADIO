@@ -3,7 +3,7 @@
 ## Overview
 
 **TACRadio_top** is the top-level FPGA design targeted to the **Xilinx / AMD Artix-7 (`xc7a35t`)** platform (e.g., `xc7a35ticsg324-1L` or `xc7a35tfgg484-2`). It implements the baseband processing, 1PPS precision timing and flywheel synchronization, TDMA framing, cryptographic zeroization, and LVDS IQ transceiver interface for an **AT86RF215IQ** RF front-end.
-
+![Yosys post synthsis diagram](./TACRadio_top.svg)
 ## Target Hardware & Toolchain
 
 * **FPGA Device:** Xilinx / AMD Artix-7 `xc7a35t` (Speed Grade `-1` / `-1L` / `-2`)
