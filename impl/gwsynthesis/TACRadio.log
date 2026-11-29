@@ -1,0 +1,68 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\DPLLv2.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\TACRadio_top.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\VCODriveFilter.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\acorn_128v2_core.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\block_interleaver.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\clk_mmcm_ctrl.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\conv_encoder_k7_r12.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\dsss_spreader.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\lvds_iq_at86rf215.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\matched_filter_16tap.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\oqpsk_demodulator.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\oqpsk_modulator.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\pps_dpll_flywheel.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\rake_2finger_despreader.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\reg_file.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\spi_reg_map_top.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\spi_slave.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\tamper_zeroize_ctrl.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\tdma_burst_formatter_deframer.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\tdma_scheduler.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\transec_acorn_wrapper.v'
+Analyzing Verilog file 'C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\viterbi.v'
+Compiling module 'TACRadio_top'("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\TACRadio_top.v":9)
+Compiling module 'clk_mmcm_ctrl'("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\clk_mmcm_ctrl.v":9)
+Compiling module 'pps_dpll_flywheel'("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\pps_dpll_flywheel.v":3)
+Compiling module 'DPLLv2(pPhRefCnt=24'b000000000010011100010000,pMissingPPS_Cnt=24'b000000000011101010011000,pBasePhaseIncrement=32'b00000010100011110101110000101001,pPosFreqPhiBase=32'b00000000000000000001000011000111,pNegFreqPhiBase=32'b11111111111111111110111100111001,pErrCntrLen=16)'("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\DPLLv2.v":39)
+Compiling module 'VCODriveFilter(pAlpha=1,pDefaultValue=32'b00000010100011110101110000101001)'("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\VCODriveFilter.v":3)
+Compiling module 'tdma_scheduler(SCHEDULE_START_S=48'd0,SCHEDULE_START_NS=30'd0)'("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\tdma_scheduler.v":13)
+Compiling module 'tamper_zeroize_ctrl'("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\tamper_zeroize_ctrl.v":8)
+Compiling module 'spi_reg_map_top'("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\spi_reg_map_top.v":8)
+Compiling module 'acorn_128v2_core'("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\acorn_128v2_core.v":9)
+Compiling module 'conv_encoder_k7_r12'("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\conv_encoder_k7_r12.v":10)
+Compiling module 'block_interleaver'("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\block_interleaver.v":9)
+Extracting RAM for identifier 'mem'("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\block_interleaver.v":59)
+Compiling module 'oqpsk_modulator'("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\oqpsk_modulator.v":3)
+Compiling module 'lvds_iq_at86rf215'("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\lvds_iq_at86rf215.v":9)
+Compiling module 'matched_filter_16tap(PN_CODE_DEFAULT=16'b1011010011100001)'("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\matched_filter_16tap.v":11)
+Compiling module 'viterbi'("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\viterbi.v":9)
+Extracting RAM for identifier 'dec_ram_lo'("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\viterbi.v":49)
+Extracting RAM for identifier 'dec_ram_hi'("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\viterbi.v":50)
+Extracting RAM for identifier 'out_buf'("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\viterbi.v":51)
+NOTE  (EX0101) : Current top module is "TACRadio_top"
+[5%] Running netlist conversion ...
+WARN  (CV0016) : Input lvds_rx_clk_p is unused("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\TACRadio_top.v":60)
+WARN  (CV0016) : Input lvds_rx_clk_n is unused("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\TACRadio_top.v":61)
+WARN  (CV0016) : Input lvds_rx_q_p is unused("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\TACRadio_top.v":64)
+WARN  (CV0016) : Input lvds_rx_q_n is unused("C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\TACRadio_top.v":65)
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "C:\Users\Dell0422\Desktop\TACRadio\TACRadio\impl\gwsynthesis\TACRadio.vg" completed
+NOTE  (TA1125) : More than 774 critical paths are ignored because having large logic level.
+[100%] Generate report file "C:\Users\Dell0422\Desktop\TACRadio\TACRadio\impl\gwsynthesis\TACRadio_syn.rpt.html" completed
+GowinSynthesis finish

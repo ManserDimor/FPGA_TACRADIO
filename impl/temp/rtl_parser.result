@@ -1,0 +1,192 @@
+[
+ {
+  "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/TACRadio_top.v",
+  "InstLine" : 9,
+  "InstName" : "TACRadio_top",
+  "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/TACRadio_top.v",
+  "ModuleLine" : 9,
+  "ModuleName" : "TACRadio_top",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/TACRadio_top.v",
+    "InstLine" : 115,
+    "InstName" : "u_clk_mmcm_ctrl",
+    "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/clk_mmcm_ctrl.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "clk_mmcm_ctrl"
+   },
+   {
+    "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/TACRadio_top.v",
+    "InstLine" : 152,
+    "InstName" : "u_pps_dpll_flywheel",
+    "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/pps_dpll_flywheel.v",
+    "ModuleLine" : 3,
+    "ModuleName" : "pps_dpll_flywheel",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/pps_dpll_flywheel.v",
+      "InstLine" : 126,
+      "InstName" : "u_dpll_core",
+      "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/DPLLv2.v",
+      "ModuleLine" : 39,
+      "ModuleName" : "DPLLv2",
+      "SubInsts" : [
+       {
+        "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/DPLLv2.v",
+        "InstLine" : 264,
+        "InstName" : "NCODrv1",
+        "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/VCODriveFilter.v",
+        "ModuleLine" : 3,
+        "ModuleName" : "VCODriveFilter"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/TACRadio_top.v",
+    "InstLine" : 221,
+    "InstName" : "u_tdma_scheduler",
+    "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/tdma_scheduler.v",
+    "ModuleLine" : 13,
+    "ModuleName" : "tdma_scheduler"
+   },
+   {
+    "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/TACRadio_top.v",
+    "InstLine" : 278,
+    "InstName" : "u_tamper_zeroize_ctrl",
+    "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/tamper_zeroize_ctrl.v",
+    "ModuleLine" : 8,
+    "ModuleName" : "tamper_zeroize_ctrl"
+   },
+   {
+    "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/TACRadio_top.v",
+    "InstLine" : 308,
+    "InstName" : "u_spi_reg_map_top",
+    "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/spi_reg_map_top.v",
+    "ModuleLine" : 8,
+    "ModuleName" : "spi_reg_map_top"
+   },
+   {
+    "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/TACRadio_top.v",
+    "InstLine" : 360,
+    "InstName" : "u_acorn_128v2_core",
+    "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/acorn_128v2_core.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "acorn_128v2_core"
+   },
+   {
+    "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/TACRadio_top.v",
+    "InstLine" : 392,
+    "InstName" : "u_conv_encoder_k7_r12",
+    "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/conv_encoder_k7_r12.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "conv_encoder_k7_r12"
+   },
+   {
+    "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/TACRadio_top.v",
+    "InstLine" : 413,
+    "InstName" : "u_tx_block_interleaver",
+    "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/block_interleaver.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "block_interleaver"
+   },
+   {
+    "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/TACRadio_top.v",
+    "InstLine" : 468,
+    "InstName" : "u_oqpsk_modulator",
+    "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/oqpsk_modulator.v",
+    "ModuleLine" : 3,
+    "ModuleName" : "oqpsk_modulator"
+   },
+   {
+    "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/TACRadio_top.v",
+    "InstLine" : 491,
+    "InstName" : "u_lvds_iq_at86rf215",
+    "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/lvds_iq_at86rf215.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "lvds_iq_at86rf215"
+   },
+   {
+    "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/TACRadio_top.v",
+    "InstLine" : 527,
+    "InstName" : "u_matched_filter_16tap",
+    "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/matched_filter_16tap.v",
+    "ModuleLine" : 11,
+    "ModuleName" : "matched_filter_16tap"
+   },
+   {
+    "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/TACRadio_top.v",
+    "InstLine" : 548,
+    "InstName" : "u_rx_block_interleaver",
+    "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/block_interleaver.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "block_interleaver"
+   },
+   {
+    "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/TACRadio_top.v",
+    "InstLine" : 567,
+    "InstName" : "u_viterbi",
+    "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/viterbi.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "viterbi"
+   }
+  ]
+ },
+ {
+  "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/dsss_spreader.v",
+  "InstLine" : 3,
+  "InstName" : "dsss_spreader",
+  "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/dsss_spreader.v",
+  "ModuleLine" : 3,
+  "ModuleName" : "dsss_spreader"
+ },
+ {
+  "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/oqpsk_demodulator.v",
+  "InstLine" : 3,
+  "InstName" : "oqpsk_demodulator",
+  "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/oqpsk_demodulator.v",
+  "ModuleLine" : 3,
+  "ModuleName" : "oqpsk_demodulator"
+ },
+ {
+  "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/rake_2finger_despreader.v",
+  "InstLine" : 4,
+  "InstName" : "rake_2finger_despreader",
+  "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/rake_2finger_despreader.v",
+  "ModuleLine" : 4,
+  "ModuleName" : "rake_2finger_despreader"
+ },
+ {
+  "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/reg_file.v",
+  "InstLine" : 3,
+  "InstName" : "reg_file",
+  "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/reg_file.v",
+  "ModuleLine" : 3,
+  "ModuleName" : "reg_file"
+ },
+ {
+  "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/spi_slave.v",
+  "InstLine" : 3,
+  "InstName" : "spi_slave",
+  "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/spi_slave.v",
+  "ModuleLine" : 3,
+  "ModuleName" : "spi_slave"
+ },
+ {
+  "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/tdma_burst_formatter_deframer.v",
+  "InstLine" : 3,
+  "InstName" : "tdma_burst_formatter_deframer",
+  "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/tdma_burst_formatter_deframer.v",
+  "ModuleLine" : 3,
+  "ModuleName" : "tdma_burst_formatter_deframer"
+ },
+ {
+  "InstFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/transec_acorn_wrapper.v",
+  "InstLine" : 3,
+  "InstName" : "transec_acorn_wrapper",
+  "ModuleFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/transec_acorn_wrapper.v",
+  "ModuleLine" : 3,
+  "ModuleName" : "transec_acorn_wrapper"
+ }
+]

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="TACRadio_top" Register="102" Alu="75" Lut="43">
+    <SubModule name="u_clk_mmcm_ctrl" Register="68" Alu="31" Lut="79"/>
+    <SubModule name="u_pps_dpll_flywheel" Register="90" Alu="102" Lut="65">
+        <SubModule name="u_dpll_core" Register="176" Alu="173" Lut="77">
+            <SubModule name="NCODrv1" Register="64" Alu="68" Lut="43"/>
+        </SubModule>
+    </SubModule>
+    <SubModule name="u_tdma_scheduler" Register="473" Alu="415" Lut="485"/>
+    <SubModule name="u_tamper_zeroize_ctrl" Register="69" Alu="15" Lut="92"/>
+    <SubModule name="u_spi_reg_map_top" Register="821" Lut="572"/>
+    <SubModule name="u_acorn_128v2_core" Register="383" Lut="424"/>
+    <SubModule name="u_conv_encoder_k7_r12" Register="14" Lut="20"/>
+    <SubModule name="u_tx_block_interleaver" Register="37" Alu="7" Lut="62" Ssram="8"/>
+    <SubModule name="u_oqpsk_modulator" Register="141" Alu="50" Lut="159" MULTADDALU18X18="2"/>
+    <SubModule name="u_lvds_iq_at86rf215" Register="54" Lut="61"/>
+    <SubModule name="u_matched_filter_16tap" Register="158" Alu="96" Lut="49"/>
+    <SubModule name="u_rx_block_interleaver" Register="41" Alu="7" Lut="72" Ssram="8"/>
+    <SubModule name="u_viterbi" Register="831" Alu="2752" Lut="4963" Bsram="5"/>
+</Module>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-synthesis-project>
+<Project>
+    <Version>beta</Version>
+    <Device id="GW2AR-18C" package="QFN88" speed="8" partNumber="GW2AR-LV18QN88C8/I7"/>
+    <FileList>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\DPLLv2.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\TACRadio_top.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\VCODriveFilter.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\acorn_128v2_core.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\block_interleaver.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\clk_mmcm_ctrl.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\conv_encoder_k7_r12.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\dsss_spreader.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\lvds_iq_at86rf215.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\matched_filter_16tap.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\oqpsk_demodulator.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\oqpsk_modulator.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\pps_dpll_flywheel.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\rake_2finger_despreader.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\reg_file.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\spi_reg_map_top.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\spi_slave.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\tamper_zeroize_ctrl.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\tdma_burst_formatter_deframer.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\tdma_scheduler.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\transec_acorn_wrapper.v" type="verilog"/>
+        <File path="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\src\viterbi.v" type="verilog"/>
+    </FileList>
+    <OptionList>
+        <Option type="disable_insert_pad" value="0"/>
+        <Option type="looplimit" value="2000"/>
+        <Option type="output_file" value="C:\Users\Dell0422\Desktop\TACRadio\TACRadio\impl\gwsynthesis\TACRadio.vg"/>
+        <Option type="print_all_synthesis_warning" value="1"/>
+        <Option type="ram_rw_check" value="0"/>
+        <Option type="top_module" value="TACRadio_top"/>
+        <Option type="verilog_language" value="sysv-2017"/>
+        <Option type="vhdl_language" value="vhdl-1993"/>
+    </OptionList>
+</Project>

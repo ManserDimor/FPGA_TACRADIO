@@ -1,0 +1,101 @@
+{
+ "Device" : "GW2AR-18C",
+ "Files" : [
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/DPLLv2.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/TACRadio_top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/VCODriveFilter.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/acorn_128v2_core.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/block_interleaver.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/clk_mmcm_ctrl.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/conv_encoder_k7_r12.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/dsss_spreader.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/lvds_iq_at86rf215.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/matched_filter_16tap.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/oqpsk_demodulator.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/oqpsk_modulator.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/pps_dpll_flywheel.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/rake_2finger_despreader.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/reg_file.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/spi_reg_map_top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/spi_slave.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/tamper_zeroize_ctrl.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/tdma_burst_formatter_deframer.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/tdma_scheduler.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/transec_acorn_wrapper.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/src/viterbi.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "C:/Users/Dell0422/Desktop/TACRadio/TACRadio/impl/temp/rtl_parser.result",
+ "Top" : "TACRadio_top",
+ "VerilogStd" : "sysv",
+ "VhdlStd" : "vhdl_93"
+}

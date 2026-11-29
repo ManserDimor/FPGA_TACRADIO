@@ -1,0 +1,32 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW2AR-18C" pn="GW2AR-LV18QN88C8/I7">gw2ar18c-000</Device>
+    <FileList>
+        <File path="src/DPLLv2.v" type="file.verilog" enable="1"/>
+        <File path="src/TACRadio_top.v" type="file.verilog" enable="1"/>
+        <File path="src/VCODriveFilter.v" type="file.verilog" enable="1"/>
+        <File path="src/acorn_128v2_core.v" type="file.verilog" enable="1"/>
+        <File path="src/block_interleaver.v" type="file.verilog" enable="1"/>
+        <File path="src/clk_mmcm_ctrl.v" type="file.verilog" enable="1"/>
+        <File path="src/conv_encoder_k7_r12.v" type="file.verilog" enable="1"/>
+        <File path="src/dsss_spreader.v" type="file.verilog" enable="1"/>
+        <File path="src/lvds_iq_at86rf215.v" type="file.verilog" enable="1"/>
+        <File path="src/matched_filter_16tap.v" type="file.verilog" enable="1"/>
+        <File path="src/oqpsk_demodulator.v" type="file.verilog" enable="1"/>
+        <File path="src/oqpsk_modulator.v" type="file.verilog" enable="1"/>
+        <File path="src/pps_dpll_flywheel.v" type="file.verilog" enable="1"/>
+        <File path="src/rake_2finger_despreader.v" type="file.verilog" enable="1"/>
+        <File path="src/reg_file.v" type="file.verilog" enable="1"/>
+        <File path="src/spi_reg_map_top.v" type="file.verilog" enable="1"/>
+        <File path="src/spi_slave.v" type="file.verilog" enable="1"/>
+        <File path="src/tamper_zeroize_ctrl.v" type="file.verilog" enable="1"/>
+        <File path="src/tdma_burst_formatter_deframer.v" type="file.verilog" enable="1"/>
+        <File path="src/tdma_scheduler.v" type="file.verilog" enable="1"/>
+        <File path="src/transec_acorn_wrapper.v" type="file.verilog" enable="1"/>
+        <File path="src/viterbi.v" type="file.verilog" enable="1"/>
+        <File path="src/TACRadio.sdc" type="file.sdc" enable="1"/>
+    </FileList>
+</Project>
