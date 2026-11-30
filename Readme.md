@@ -1,4 +1,4 @@
-# TACRadio FPGA Firmware (`TACRadio_top` — Artix-7 `xc7a35t` Port)
+# TACRadio FPGA Firmware (`TACRadio_top` — Gowin Arora `GW2AR-LV18QN88C8/I7` Port)
 
 ## Overview
 
