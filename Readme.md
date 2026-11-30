@@ -2,18 +2,18 @@
 
 ## Overview
 
-**TACRadio_top** is the top-level FPGA design targeted to the **Xilinx / AMD Artix-7 (`xc7a35t`)** platform (e.g., `xc7a35ticsg324-1L` or `xc7a35tfgg484-2`). It implements the baseband processing, 1PPS precision timing and flywheel synchronization, TDMA framing, cryptographic zeroization, and LVDS IQ transceiver interface for an **AT86RF215IQ** RF front-end.
+**TACRadio_top** is the top-level FPGA design targeted to the **Gowin Arora (`GW2AR-18`)** platform (e.g., `GW2AR-LV18QN88C8/I7`). It implements the baseband processing, 1PPS precision timing and flywheel synchronization, TDMA framing, cryptographic zeroization, and LVDS IQ transceiver interface for an **AT86RF215IQ** RF front-end.
 ![Yosys post synthsis diagram](./TACRadio_top.svg)
 ## Target Hardware & Toolchain
 
-* **FPGA Device:** Xilinx / AMD Artix-7 `xc7a35t` (Speed Grade `-1` / `-1L` / `-2`)
+* **FPGA Device:** Gowin Arora `GW2AR-LV18QN88C8/I7`
 * **RF Transceiver:** Microchip AT86RF215IQ (LVDS IQ DDR Interface)
-* **EDA Toolchain:** Xilinx Vivado Design Suite (Vivado Synthesis, Implementation, and Static Timing Analysis)
+* **EDA Toolchain:** GOWIN IDE 1.9.9
 * **Constraints File:** `TACRadio_top_xc7a35t.xdc` (Xilinx Design Constraints)
 
-## Artix-7 (`xc7a35t`) Architecture & Primitive Mapping
+## Gowin Arora (`GW2AR-18`) Architecture & Primitive Mapping
 
-When targeting Artix-7 instead of Gowin, clock management, global clock routing, and differential I/O primitives map directly to dedicated 7-Series hardware resources:
+When targeting Gowin Arora, clock management, global clock routing, and differential I/O primitives map directly to dedicated Arora hardware resources:
 
 ### 1. Clocking & Reset Management (`clk_mmcm_ctrl`)
 * **Clock Generation (`MMCME2_BASE` / `PLLE2_BASE`):** Replaces Gowin clock dividers/PLLs with a dedicated Artix-7 MMCM or PLL to generate clean phase-aligned clocks from `ref_clk` (100 MHz, `10.000 ns`).
